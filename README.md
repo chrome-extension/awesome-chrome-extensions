@@ -9,6 +9,7 @@
 
 - [Developer](#developer)
 - [General](#general)
+- [Privacy & Security](#privacy--security)
 
 ---
 
@@ -81,6 +82,10 @@
 - [Violentmonkey](https://chrome.google.com/webstore/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag) - Provides userscript support for browsers.
 - [Violentmonkey](https://github.com/violentmonkey/violentmonkey) - Provides userscripts support for browsers.
 - [Wappalyzer](https://chrome.google.com/webstore/detail/wappalyzer/gppongmhjkpfnbhagpmjfkannfbllamg) - Can identify the technologies that were used to build a particular website you are viewing.
+
+## Privacy & Security
+
+- [PrivacyScrubber](https://chromewebstore.google.com/detail/privacyscrubber-%E2%80%94-zero-tr/pimoejgefeilajmmbpghifdmhdlkgjol) - Zero-trust client-side PII sanitizer for AI workflows and text prompts.
 
 ---
 
